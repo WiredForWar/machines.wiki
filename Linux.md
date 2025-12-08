@@ -1,4 +1,7 @@
-**For GNU/Linux users (updated on Feb 26 / 2024)**
+
+## Installation
+
+**Updated on Dec 08 / 2025**
 
 Use Flatpak to install the client (only amd64 for now):
 ```
@@ -8,19 +11,13 @@ or just open the linked file https://wiredforwar.github.io/flatpak/wiredforwar-m
 Flatpak (the manager) installation howto: https://flatpak.org/setup
 
 After the installation but *before* the first run, download the assets from https://lordovervolt.com/machines (e.g. http://markol.usermd.net/machines/machines-assets.7z) and extract them to `~/.var/app/io.github.wiredforwar.machines/data/`, so there are `sounds` and other assets inside the `~/.var/app/io.github.wiredforwar.machines/data/machines/data/machines` directory.
-Personally I also use the "Enlarged textures" (http://markol.usermd.net/machines/machines-models.7z). Those should be extracted to the `machines` directory so the `models/planet` from the archive overwrite the files at `~/.var/app/io.github.wiredforwar.machines/data/machines/models/`.
+
 Here is a short script doing that for you:
 ```
 mkdir -p ~/.var/app/io.github.wiredforwar.machines/downloads
 cd ~/.var/app/io.github.wiredforwar.machines/downloads
 wget http://markol.usermd.net/machines/machines-assets.7z
 7z x machines-assets.7z -o../data
-```
-and (maybe) you 'd want to add the enlarged textures:
-```
-cd ~/.var/app/io.github.wiredforwar.machines/downloads
-wget http://markol.usermd.net/machines/machines-models.7z
-7z x -aoa machines-models.7z -o../data/machines
 ```
 Then you can run the game normally (e.g. via desktop menu). Flatpak command to run the game is:
 ```
@@ -30,4 +27,39 @@ On an update released you can use your preferred Flatpak frontend or install the
 ```
 flatpak update io.github.wiredforwar.machines
 ```
+
+## Mods installation
+
+The mods should be extracted to `~/.var/app/io.github.wiredforwar.machines/data/machines/mods/`.
+
+1. Download the mod .7z to a directory.
+2. Use command line to extract the files. Open the directory with the file and run `7z x mod-name.7z -o~/.var/app/io.github.wiredforwar.machines/data/machines/mods/`
+
+## Enlarged textures
+
+There is a set of AI-enhanced (enlarged) textures (http://markol.usermd.net/machines/machines-models.7z). Those should be extracted to the `machines` directory so the `models/planet` from the archive overwrite the files at `~/.var/app/io.github.wiredforwar.machines/data/machines/models/`.
+
+Do the follow commands if you want to install the textures:
+```
+cd ~/.var/app/io.github.wiredforwar.machines/downloads
+wget http://markol.usermd.net/machines/machines-models.7z
+7z x -aoa machines-models.7z -o../data/machines
+```
+
+
+## Troubleshooting
+
+### Updating from old installation
+
+If you already had the game installed via Flatpak then you probably have to re-add the repository (now the repository is signed with different GPG key because the previous key expired in August 2025).
+
+The typical error is `error: No such ref 'app/io.github.wiredforwar.machines/x86_64/stable' in remote wiredforwar` but your mileage may vary.
+
+Use `flatpak remote-delete wiredforwar` to remove the repo and `flatpak uninstall io.github.wiredforwar.machines` to uninstall the game. Then follow the installation process from the first step.
+
+Note: normally the the application files are kept intact on uninstall, so you don't have to re-download assets.
+
+
+### Logs
+
 The logs are in `~/.var/app/io.github.wiredforwar.machines/logs`, and the save files are in `~/.var/app/io.github.wiredforwar.machines/savegame`.
