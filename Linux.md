@@ -1,7 +1,7 @@
 
 ## Installation
 
-**Updated on Dec 08 / 2025**
+**Updated on December 8, 2025**
 
 Use Flatpak to install the client (only amd64 for now):
 ```
