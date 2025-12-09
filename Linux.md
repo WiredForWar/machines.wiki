@@ -62,7 +62,7 @@ wget https://download.wiredforwar.org/Mods/the-bird-001.7z
 7z x the-bird-001.7z -o../data/machines/mods
 ```
 
-## Enlarged textures
+### Enlarged textures
 
 There is a set of AI-enhanced (enlarged) textures (http://markol.usermd.net/machines/machines-models.7z). Those should be extracted to the `machines` directory so the `models/planet` from the archive overwrite the files at `~/.var/app/io.github.wiredforwar.machines/data/machines/models/`.
 
