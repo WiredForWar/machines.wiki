@@ -12,6 +12,8 @@ Flatpak (the manager) installation howto: https://flatpak.org/setup
 
 After the installation but *before* the first run, download the assets from https://lordovervolt.com/machines (e.g. http://markol.usermd.net/machines/machines-assets.7z) and extract them to `~/.var/app/io.github.wiredforwar.machines/data/`, so there are `sounds` and other assets inside the `~/.var/app/io.github.wiredforwar.machines/data/machines/data/machines` directory.
 
+:warning: The directory does not exist before the first run. Don't worry and just create it manually (like in the first line of the script below).
+
 Here is a short script doing that for you:
 ```sh
 mkdir -p ~/.var/app/io.github.wiredforwar.machines/downloads
