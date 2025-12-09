@@ -33,18 +33,49 @@ For those files the game will accumulate data from the vanilla file and then fro
 
 The file of the mod with the highest priority will be parsed last, so it can override changes made by the previous files.
 
+## Templates
+
+### my-dozer-mod
+
+There is a template mod which adjusts Dozer health points and rename it to `My Dozer`.
+
+To modify Dozer's HP it is enough to put a `parmdata.dat` with this content to `mods/my-dozer-mod/data/`:
+```
+MACHINES
+
+TYPE CONSTRUCTOR DOZER
+    HP 500
+END
+
+END MACHINES
+```
+
+To rename the machine in game it is enough to put a `machstrg.xml` with this content to `mods/my-dozer-mod/`:
+```
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string id="181">My Dozer Constructor</string>
+</resources>
+```
+
+The template is available at https://download.wiredforwar.org/Mods/my-dozer-mod-001.7z
+
 # Known mods
 
 ## Localizations
+
 ### German localization
 
+TBD
+
 ## Others
+
 ### The Dragon
 
-https://wiredforwar.github.io/mods/the-dragon-001.7z
+https://download.wiredforwar.org/Mods/the-dragon-001.7z
 
 ### The Bird
 
 Adjusts max zoom for Zenith camera
 
-https://wiredforwar.github.io/mods/the-bird-001.7z
+https://download.wiredforwar.org/Mods/the-bird-001.7z
