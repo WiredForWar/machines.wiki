@@ -3,14 +3,31 @@
 
 **Updated on December 8, 2025**
 
-Use Flatpak to install the client (only amd64 for now):
+### Flatpak (the package manager)
+
+Ensure that you have Flatpak installed and flathub remote enabled. Follow the Flatpak installation howto: https://flatpak.org/setup
+
+You can run the following command to add flathub if it is missing:
+```
+flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+```
+
+### Installing the game
+
+The game is not published on flathub (maybe it is possible as the game is GPLv3 but we also bundle some game assets with unclear license).
+We host own Flatpak repository instead.
+
+Use Flatpak to add the remote and install the game:
 ```
 flatpak install --user https://wiredforwar.github.io/flatpak/wiredforwar-machines.flatpakref
 ```
 or just open the linked file https://wiredforwar.github.io/flatpak/wiredforwar-machines.flatpakref with default Flatpak frontend.
-Flatpak (the manager) installation howto: https://flatpak.org/setup
 
-After the installation but *before* the first run, download the assets from https://lordovervolt.com/machines (e.g. http://markol.usermd.net/machines/machines-assets.7z) and extract them to `~/.var/app/io.github.wiredforwar.machines/data/`, so there are `sounds` and other assets inside the `~/.var/app/io.github.wiredforwar.machines/data/machines/data/machines` directory.
+:warning: Only x86_64 aka amd64 platform is supported for now.
+
+### Providing the assets
+
+After the installation but *before* the first run (you can try to run but the game won't start), download the assets from https://lordovervolt.com/machines (e.g. http://markol.usermd.net/machines/machines-assets.7z or https://download.wiredforwar.org/Game/Community-Build-1.5/machines-assets.7z) and extract them to `~/.var/app/io.github.wiredforwar.machines/data/`, so there are `sounds` and other assets inside the `~/.var/app/io.github.wiredforwar.machines/data/machines/data/machines` directory.
 
 :warning: The directory does not exist before the first run. Don't worry and just create it manually (like in the first line of the script below).
 
@@ -18,7 +35,7 @@ Here is a short script doing that for you:
 ```sh
 mkdir -p ~/.var/app/io.github.wiredforwar.machines/downloads
 cd ~/.var/app/io.github.wiredforwar.machines/downloads
-wget http://markol.usermd.net/machines/machines-assets.7z
+wget https://download.wiredforwar.org/Game/Community-Build-1.5/machines-assets.7z
 7z x machines-assets.7z -o../data
 ```
 Then you can run the game normally (e.g. via desktop menu). Flatpak command to run the game is:
@@ -41,7 +58,7 @@ For example:
 ```sh
 mkdir -p ~/.var/app/io.github.wiredforwar.machines/downloads
 cd ~/.var/app/io.github.wiredforwar.machines/downloads
-wget https://wiredforwar.github.io/mods/the-bird-001.7z
+wget https://download.wiredforwar.org/Mods/the-bird-001.7z
 7z x the-bird-001.7z -o../data/machines/mods
 ```
 
@@ -52,10 +69,9 @@ There is a set of AI-enhanced (enlarged) textures (http://markol.usermd.net/mach
 Do the follow commands if you want to install the textures:
 ```sh
 cd ~/.var/app/io.github.wiredforwar.machines/downloads
-wget http://markol.usermd.net/machines/machines-models.7z
+wget https://download.wiredforwar.org/Mods/machines-models.7z
 7z x -aoa machines-models.7z -o../data/machines
 ```
-
 
 ## Troubleshooting
 
@@ -69,6 +85,15 @@ Use `flatpak remote-delete wiredforwar` to remove the repo and `flatpak uninstal
 
 Note: normally the the application files are kept intact on uninstall, so you don't have to re-download assets.
 
+### Platform package is not installed
+
+In case if you get a error such as
+> `error: The application io.github.wiredforwar.machines/x86_64/stable requires the runtime org.freedesktop.Platform/x86_64/23.08 which was not found`
+
+please try to install the platform manually:
+```
+flatpak install flathub org.freedesktop.Platform/x86_64/23.08
+```
 
 ### Logs
 
