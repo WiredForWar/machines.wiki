@@ -35,6 +35,16 @@ The file of the mod with the highest priority will be parsed last, so it can ove
 
 # Known mods
 
-- German localization
-- The Dragon
-- The Bird
+## Localizations
+### German localization
+
+## Others
+### The Dragon
+
+https://wiredforwar.github.io/mods/the-dragon-001.7z
+
+### The Bird
+
+Adjusts max zoom for Zenith camera
+
+https://wiredforwar.github.io/mods/the-bird-001.7z
