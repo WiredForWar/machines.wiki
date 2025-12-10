@@ -1,3 +1,7 @@
+# Installation
+
+Extract the mod archive to the game `/mods/` directory. Ensure that you're using the latest game build (at least `wfw-20251209`).
+
 # Known mods
 
 ### German localization
