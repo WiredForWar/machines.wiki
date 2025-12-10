@@ -26,7 +26,7 @@ https://download.wiredforwar.org/Mods/the-dragon-001.7z
 
 # Modding support
 
-As of v1.7.3 the game supports files override (substitution) and also supports merge of files content for some special files.
+As of v1.7.3 the game supports files override (substitution) and also supports layering or merge of files content for some special files.
 
 ## Mods priority
 
