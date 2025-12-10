@@ -1,3 +1,24 @@
+# Known mods
+
+### German localization
+
+https://download.wiredforwar.org/Mods/de-200_alpha3.7z
+
+Known issues:
+- `Locate Minerals` is not translated (the translation does not it in HotKeys menu)
+- Keyboard key names are not translated (the game does not support keys translation yet)
+
+### The Bird
+
+Adjusts max zoom for Zenith camera
+
+https://download.wiredforwar.org/Mods/the-bird-001.7z
+
+### The Dragon
+
+A secret mod which changes something.
+
+https://download.wiredforwar.org/Mods/the-dragon-001.7z
 
 # Modding support
 
@@ -59,23 +80,3 @@ To rename the machine in game it is enough to put a `machstrg.xml` with this con
 ```
 
 The template is available at https://download.wiredforwar.org/Mods/my-dozer-mod-001.7z
-
-# Known mods
-
-## Localizations
-
-### German localization
-
-TBD
-
-## Others
-
-### The Dragon
-
-https://download.wiredforwar.org/Mods/the-dragon-001.7z
-
-### The Bird
-
-Adjusts max zoom for Zenith camera
-
-https://download.wiredforwar.org/Mods/the-bird-001.7z
