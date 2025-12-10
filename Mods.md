@@ -20,7 +20,7 @@ https://download.wiredforwar.org/Mods/the-bird-001.7z
 
 ### The Dragon
 
-A secret mod which changes something.
+Changes motion sequence intervals (does not change pathfinding or units speed but fixes some stucks).
 
 https://download.wiredforwar.org/Mods/the-dragon-001.7z
 
