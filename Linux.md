@@ -42,6 +42,9 @@ Then you can run the game normally (e.g. via desktop menu). Flatpak command to r
 ```
 flatpak run io.github.wiredforwar.machines
 ```
+
+## Update
+
 On an update released you can use your preferred Flatpak frontend or install the update via console:
 ```
 flatpak update io.github.wiredforwar.machines
