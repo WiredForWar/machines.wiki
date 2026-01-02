@@ -42,6 +42,8 @@ The game will use exactly one file from the highest priority mod only.
 - `data/global.cst`
 - `data/global.rst`
 - `data/zenith.dat`
+- `gui/menu/wait.bmp`
+- `gui/menu/waitlobb.bmp`
 
 Also:
 - Scenario files (e.g. `data/m_desert.scn`)
