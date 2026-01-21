@@ -10,3 +10,5 @@ E.g. we can provide a localization mod which provides a text for just one transl
 ```
 
 To keep your localization up to date, check the [history](https://github.com/WiredForWar/machines-localizations/commits/dev/en) of the English localization.
+
+See also: https://github.com/WiredForWar/machines/wiki/Mods#german-localization
