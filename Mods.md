@@ -6,11 +6,7 @@ Extract the mod archive to the game `/mods/` directory. Ensure that you're using
 
 ### German localization
 
-https://download.wiredforwar.org/Mods/de-200_alpha3.7z
-
-Known issues:
-- `Locate Minerals` is not translated (the translation does not it in HotKeys menu)
-- Keyboard key names are not translated (the game does not support keys translation yet)
+https://download.wiredforwar.org/Mods/lang-de-001.7z
 
 ### The Bird
 
