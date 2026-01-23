@@ -91,11 +91,11 @@ Note: normally the the application files are kept intact on uninstall, so you do
 ### Platform package is not installed
 
 In case if you get a error such as
-> `error: The application io.github.wiredforwar.machines/x86_64/stable requires the runtime org.freedesktop.Platform/x86_64/23.08 which was not found`
+> `error: The application io.github.wiredforwar.machines/x86_64/stable requires the runtime org.freedesktop.Platform/x86_64/25.08 which was not found`
 
 please try to install the platform manually:
 ```
-flatpak install flathub org.freedesktop.Platform/x86_64/23.08
+flatpak install flathub org.freedesktop.Platform/x86_64/25.08
 ```
 
 ### Logs
