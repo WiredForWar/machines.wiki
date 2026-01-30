@@ -1,9 +1,9 @@
 
-## Installation
+# Installation
 
 **Updated on December 8, 2025**
 
-### Flatpak (the package manager)
+## Flatpak (the package manager)
 
 Ensure that you have Flatpak installed and flathub remote enabled. Follow the Flatpak installation howto: https://flatpak.org/setup
 
@@ -12,7 +12,7 @@ You can run the following command to add flathub if it is missing:
 flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
 ```
 
-### Installing the game
+## Installing the game
 
 The game is not published on flathub (maybe it is possible as the game is GPLv3 but we also bundle some game assets with unclear license).
 We host own Flatpak repository instead.
@@ -25,7 +25,7 @@ or just open the linked file https://wiredforwar.github.io/flatpak/wiredforwar-m
 
 :warning: Only x86_64 aka amd64 platform is supported for now.
 
-### Providing the assets
+## Providing the assets
 
 After the installation but *before* the first run (you can try to run but the game won't start), download the assets from https://lordovervolt.com/machines (e.g. http://markol.usermd.net/machines/machines-assets.7z or https://download.wiredforwar.org/Game/Community-Build-1.5/machines-assets.7z) and extract them to `~/.var/app/io.github.wiredforwar.machines/data/`, so there are `sounds` and other assets inside the `~/.var/app/io.github.wiredforwar.machines/data/machines/data/machines` directory.
 
@@ -43,14 +43,16 @@ Then you can run the game normally (e.g. via desktop menu). Flatpak command to r
 flatpak run io.github.wiredforwar.machines
 ```
 
-## Update
+# Update
 
 On an update released you can use your preferred Flatpak frontend or install the update via console:
 ```
 flatpak update io.github.wiredforwar.machines
 ```
 
-## Mods installation
+# Mods installation
+
+See [wiki/Mods#known-mods](https://github.com/WiredForWar/machines/wiki/Mods#known-mods) for the list of the mods and compatibility notes.
 
 The mods should be extracted to `~/.var/app/io.github.wiredforwar.machines/data/machines/mods/`.
 
@@ -65,7 +67,7 @@ wget https://download.wiredforwar.org/Mods/the-bird-001.7z
 7z x the-bird-001.7z -o../data/machines/mods
 ```
 
-### Enlarged textures
+## Enlarged textures
 
 There is a set of AI-enhanced (enlarged) textures (http://markol.usermd.net/machines/machines-models.7z). Those should be extracted to the `machines` directory so the `models/planet` from the archive overwrite the files at `~/.var/app/io.github.wiredforwar.machines/data/machines/models/`.
 
@@ -76,9 +78,9 @@ wget https://download.wiredforwar.org/Mods/machines-models.7z
 7z x -aoa machines-models.7z -o../data/machines
 ```
 
-## Troubleshooting
+# Troubleshooting
 
-### Updating from old Flatpak installation (before 2025)
+## Updating from old Flatpak installation (before 2025)
 
 If you already had the game installed via Flatpak then you probably have to re-add the repository (now the repository is signed with different GPG key because the previous key expired in August 2025).
 
@@ -93,7 +95,7 @@ Then follow the [installation guide](#Installing-the-game) from the first step.
 
 > Note: normally the the application files are kept intact on uninstall, so you don't have to re-download assets.
 
-### Platform package is not installed
+## Platform package is not installed
 
 In case if you get a error such as
 > `error: The application io.github.wiredforwar.machines/x86_64/stable requires the runtime org.freedesktop.Platform/x86_64/25.08 which was not found`
@@ -103,6 +105,6 @@ please try to install the platform manually:
 flatpak install flathub org.freedesktop.Platform/x86_64/25.08
 ```
 
-### Logs
+## Logs
 
 The logs are in `~/.var/app/io.github.wiredforwar.machines/logs`, and the save files are in `~/.var/app/io.github.wiredforwar.machines/savegame`.
