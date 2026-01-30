@@ -84,9 +84,14 @@ If you already had the game installed via Flatpak then you probably have to re-a
 
 The typical error is `error: No such ref 'app/io.github.wiredforwar.machines/x86_64/stable' in remote wiredforwar` but your mileage may vary.
 
-Use `flatpak remote-delete wiredforwar` to remove the repo and `flatpak uninstall io.github.wiredforwar.machines` to uninstall the game. Then follow the installation process from the first step.
+Use the following commands to remove the (old) repository and uninstall the game:
+```
+flatpak remote-delete wiredforwar
+flatpak uninstall io.github.wiredforwar.machines
+```
+Then follow the [installation guide](#Installing-the-game) from the first step.
 
-Note: normally the the application files are kept intact on uninstall, so you don't have to re-download assets.
+> Note: normally the the application files are kept intact on uninstall, so you don't have to re-download assets.
 
 ### Platform package is not installed
 
