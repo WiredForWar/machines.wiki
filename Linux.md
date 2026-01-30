@@ -78,7 +78,7 @@ wget https://download.wiredforwar.org/Mods/machines-models.7z
 
 ## Troubleshooting
 
-### Updating from old installation (before 2025)
+### Updating from old Flatpak installation (before 2025)
 
 If you already had the game installed via Flatpak then you probably have to re-add the repository (now the repository is signed with different GPG key because the previous key expired in August 2025).
 
