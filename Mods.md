@@ -42,6 +42,7 @@ The game will use exactly one file from the highest priority mod only.
 - `gui/menu/waitlobb.bmp`
 
 Also:
+- UI files (should work for virtually all images in `gui/`)
 - Scenario files (e.g. `data/m_desert.scn`)
 - Planet map files (e.g. `models/planet/desert/desert.psf`)
   - Other files such as `.csp` are always looked up next to the `.psf` file.
