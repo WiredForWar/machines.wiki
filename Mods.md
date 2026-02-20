@@ -43,6 +43,7 @@ The game will use exactly one file from the highest priority mod only.
 
 Also:
 - UI files (should work for virtually all images in `gui/`)
+  - The game will look for the files matching the current scale factor first (e.g. if scaling is 200% then the game 'll search for `_2x.png`, and only if there is no such files in mods and game own data, then it 'll look for `.bmp`)
 - Scenario files (e.g. `data/m_desert.scn`)
 - Planet map files (e.g. `models/planet/desert/desert.psf`)
   - Other files such as `.csp` are always looked up next to the `.psf` file.
