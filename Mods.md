@@ -1,12 +1,12 @@
 # Installation
 
-Extract the mod archive to the game `/mods/` directory. Ensure that you're using the latest game build (at least `wfw-20251209`).
+Extract the mod archive to the game `/mods/` directory. Ensure that you're using the [latest](https://github.com/WiredForWar/machines/releases/latest) game build (v1.7.5 is highly recommended).
 
 # Known mods
 
 ### German localization
 
-https://download.wiredforwar.org/Mods/lang-de-001.7z
+https://download.wiredforwar.org/Mods/lang-de-002.7z (for Machines v1.7.5)
 
 ### The Bird
 
@@ -27,8 +27,11 @@ As of v1.7.3 the game supports files override (substitution) and also supports l
 ## Mods priority
 
 There is no way to set mod priority just yet. For now the mods are sorted
-alphabetically. That is, if you have mods `a-mod`, `b-mod` then `a-mod` files
-'ll get the highest priority.
+alphabetically.
+
+_Since v1.7.5_: if you have mods `mod-v1`, `mod-v2` then `mod-v2` files 'll get the highest priority.
+
+Previous builds had the order inverted.
 
 ## Simple override
 
